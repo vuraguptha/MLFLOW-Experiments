@@ -1,0 +1,69 @@
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+
+# -------------------------
+# Virtual Environments
+# -------------------------
+venv/
+env/
+.venv/
+
+# -------------------------
+# Jupyter Notebooks
+# -------------------------
+.ipynb_checkpoints/
+*.ipynb~
+
+# -------------------------
+# Logs & Outputs
+# -------------------------
+*.log
+logs/
+outputs/
+*.out
+*.err
+
+# -------------------------
+# MLflow
+# -------------------------
+mlruns/
+.mlflow/
+
+# -------------------------
+# Data files
+# -------------------------
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.parquet
+*.json
+*.xml
+.data/
+*.docx
+*.pdf
+# -------------------------
+# Models & Artifacts
+# -------------------------
+# models/
+artifacts/
+*.h5
+*.pkl
+*.joblib
+mlruns/
+
+
+# -------------------------
+# OS / Editor files
+# -------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
